@@ -46,8 +46,6 @@ Download and Package Installation
 
 * [EGRET flowHistory presentation](https://github.com/USGS-CIDA/WRTDS/raw/master/Documentation/EGRET flowHistory presentation.pdf) (pdf)
 
-* The [Download page](https://github.com/USGS-CIDA/WRTDS/downloads) is being deprecated by gitHub. 
-
 ### Installation:
 While the EGRET and dataRetreival packages are in development (and not on CRAN), the following packages must first be manually installed: 
 * zoo
