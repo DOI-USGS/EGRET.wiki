@@ -34,15 +34,16 @@ Package Installation
 ---------------------------------
 
 While the EGRET and dataRetreival packages are in development (and not on CRAN), the following packages must first be manually installed: 
-* zoo
 * survival
 * plyr
 * fields
 * spam - (spam is a legitimate package: SPArse Matrix)
+* methods
+* XML, RCurl, and zoo for dataRetrieval package
 
 To install the EGRET package:
 
-	install.packages(c("zoo","survival","methods","fields","spam","XML","RCurl"))
+	install.packages(c("zoo","survival","methods","fields","spam","plyr","XML","RCurl"))
 	install.packages("dataRetrieval", repos="http://usgs-r.github.com", type="source")
 	install.packages("EGRET", repos="http://usgs-r.github.com", type="source")
 
