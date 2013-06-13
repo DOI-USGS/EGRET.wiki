@@ -2,11 +2,12 @@ Package Installation
 ---------------------------------
 
 While the EGRET and dataRetreival packages are in development (and not on CRAN), the following packages must first be manually installed: 
-* zoo
 * survival
 * plyr
 * fields
 * spam - (spam is a legitimate package: SPArse Matrix)
+* methods
+* zoo, XML, RCurl for dataRetrieval package
 
 To install the EGRET package:
 
