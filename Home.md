@@ -79,7 +79,7 @@ The manual assumes that the user understands the concepts underlying WRTDS.  Thu
 
 * [EGRET vignette](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET_vignette_1.2.4.pdf) (pdf)
 
-* [dataRetrieval vignette](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval_vignette_1_2_2.pdf) (pdf)
+* [dataRetrieval vignette](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval_vignette_1_2_1.pdf) (pdf)
 
 
 Version updates
