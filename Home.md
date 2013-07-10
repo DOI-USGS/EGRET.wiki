@@ -111,7 +111,7 @@ Version updates
 
 	* Fixed a small leap year bug by changing day of year by making Feb. 29 always 59, and March 1st always 60 (even in non-leap years).
 
-* Version 1.2.1:	April 27, 2013
+* Version 1.2.1:	February 20, 2013
 
 	* Improved documentation, especially example functions.
 
