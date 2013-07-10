@@ -75,6 +75,7 @@ Version updates
 
 	* Fixed a small leap year bug
 	* Improved ability to modify graphic functions
+	* Added dataframe returns to table functions
 
 * Version 1.2.3 February 21, 2013
 
