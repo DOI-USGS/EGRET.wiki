@@ -72,6 +72,7 @@ Version updates
 ####EGRET
 
 * Version 1.2.4 July 10, 2013
+
 	* Fixed a small leap year bug
         * Improved ability to modify graphic functions
 
