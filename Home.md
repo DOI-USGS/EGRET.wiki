@@ -56,11 +56,11 @@ The manual assumes that the user understands the concepts underlying WRTDS.  Thu
 
 ## Available Downloads
 
-* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET%2Bmanual_4.doc) (Word Document)
+* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/Documentation/EGRETmanual_5.pdf) (pdf)
 
-* [EGRET vignette](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET_vignette_1.2.4.pdf) (pdf)
+* [EGRET vignette](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET.pdf) (pdf)
 
-* [dataRetrieval vignette](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval_vignette_1_2_1.pdf) (pdf)
+* [dataRetrieval vignette](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval.pdf) (pdf)
 
 * [WRTDS NWQMC course slides 2012](https://github.com/USGS-R/EGRET/raw/Documentation/WRTDS+NWQMC+course.pdf) (pdf)
 
