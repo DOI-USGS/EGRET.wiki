@@ -111,6 +111,16 @@ Version updates
 
 	* Fixed a small leap year bug by changing day of year by making Feb. 29 always 59, and March 1st always 60 (even in non-leap years).
 
+* Version 1.2.1:	April 27, 2013
+
+	* Improved documentation, especially example functions.
+
+	* Improved vignette for a more complete walk-through.
+
+	* Expanded the capabilities to retrieve raw data from the web services.
+
+	* Added Storet data retrievals in getWQPData function
+
 * Version 1.0.5:	June 27, 2012
 
 	* Fixed a bug that caused problems when using mergeReport() without explicitly stating Daily and Sample.
