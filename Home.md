@@ -74,7 +74,7 @@ Version updates
 * Version 1.2.4 July 10, 2013
 
 	* Fixed a small leap year bug
-        * Improved ability to modify graphic functions
+	* Improved ability to modify graphic functions
 
 * Version 1.2.3 February 21, 2013
 
