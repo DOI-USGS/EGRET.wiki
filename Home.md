@@ -119,7 +119,7 @@ Version updates
 
 	* Expanded the capabilities to retrieve raw data from the web services.
 
-	* Added Storet data retrievals in getWQPData function
+	* Added STORET data retrievals in getWQPData function
 
 * Version 1.0.5:	June 27, 2012
 
