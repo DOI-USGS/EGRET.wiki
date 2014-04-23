@@ -57,7 +57,7 @@ The manual assumes that the user understands the concepts underlying WRTDS.  Thu
 
 ## Available Downloads
 
-* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/Documentation/EGRETmanual_5.pdf) (pdf)
+* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/Documentation/draft+user+guide+for+EGRET+and+dataRetrieval+2014-04-14.pdf) (pdf)
 
 * [EGRET vignette](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET.pdf) (pdf)
 
