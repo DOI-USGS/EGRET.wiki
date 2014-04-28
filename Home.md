@@ -65,7 +65,7 @@ The manual assumes that the user understands the concepts underlying WRTDS.  Thu
 
 * [WRTDS Water Quality Seminar July 2013](https://github.com/USGS-R/EGRET/raw/Documentation/WRTDS OWQ 10July2013.pdf) (pdf)
 
-* [WRTDS NWQMC course slides 2012](https://github.com/USGS-R/EGRET/raw/Documentation/WRTDS+NWQMC+course.pdf) (pdf)
+* [dataRetrieval and EGRET short course, NWQMC 2014](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval+and+EGRET+short+course+NWQMC+2014.pdf) (pdf)
 
 * [EGRET flowHistory presentation 2012](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET+flowHistory+presentation.pdf) (pdf)
 
