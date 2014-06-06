@@ -33,7 +33,7 @@ To subscribe to an email list concerning updates to these R packages, please sen
 Package Installation
 ---------------------------------
 
-To install the EGRET and dataRetrieval packages, you need to use R 3.0 or greater, then use the following commands:
+To install the EGRET and dataRetrieval packages, you need to use R 3.0 or greater, then use the following command:
 
 	install.packages(c("dataRetrieval","EGRET"), 
 	repos=c("http://usgs-r.github.com","http://cran.us.r-project.org"),
