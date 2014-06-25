@@ -1,4 +1,4 @@
-Exploration and Graphics for RivEr Time-series (EGRET)
+Exploration and Graphics for RivEr Trends (EGRET)
 =============
 
 Exploration and Graphics for RivEr Trends (EGRET): 
