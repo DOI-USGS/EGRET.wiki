@@ -1,11 +1,11 @@
 Package Installation
 ---------------------------------
 
-To install the EGRET package:
-1. Install R 3.0 or greater
-2. Run the following commands:
+To install the EGRET and dataRetrieval packages you need to be using R 3.0 or greater. Then use the following command:
 
-	install.packages(c("zoo","survival","methods","plyr","fields","spam","XML","RCurl","plyr"))
-	install.packages("dataRetrieval", repos="http://usgs-r.github.com")
-	install.packages("EGRET", repos="http://usgs-r.github.com")
+	install.packages(c("dataRetrieval","EGRET"), 
+	repos=c("http://usgs-r.github.com","http://cran.us.r-project.org"),
+	dependencies=TRUE,
+	type="both")
+
 
