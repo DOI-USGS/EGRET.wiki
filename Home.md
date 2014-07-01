@@ -15,6 +15,9 @@ Overview of EGRET:  The following are 4 major features of EGRET.
 
 4. It has a streamflow history component, not related to water quality, that is not a part of WRTDS, but uses some similar concepts and shares some of the basic software and data structures.  This component, called flowHistory provides a variety of table and graphical outputs looking only at flow statistics (like annual mean, annual 7-day low flow, annual 1-day maximum, or seasonal versions of these) all based on time-series smoothing.  It is designed to be used in long-term studies of streamflow change (associated with climate or land use or water use change) and works best for daily streamflow data sets of 50 years or longer.   It is put together with the WRTDS method because it uses the same data retrieval infrastructure as WRTDS and the same data structure.  
 
+Please visit the wiki for more information:
+[EGRET Wiki](https://github.com/USGS-R/EGRET/wiki)
+
 Disclaimer
 ----------
 This software is in the public domain because it contains materials that originally came from the United States Geological Survey, an agency of the United States Department of Interior. For more information, see the official USGS copyright policy at [http://www.usgs.gov/visual-id/credit_usgs.html#copyright](http://www.usgs.gov/visual-id/credit_usgs.html#copyright)
@@ -26,19 +29,18 @@ Subscribe
 Please email questions, comments, and feedback to: 
 egret_comments@usgs.gov
 
-Additionally, bugs can be reported using the 'Issues' page above. Please be as descriptive as possible, and include the version of R that you are using. 
-
-To subscribe to an email list concerning updates to these R packages, please send a request to egret_comments@usgs.gov.
+Additionally, to subscribe to an email list concerning updates to these R packages, please send a request to egret_comments@usgs.gov.
 
 Package Installation
 ---------------------------------
 
-To install the EGRET and dataRetrieval packages, you need to use R 3.0 or greater, then use the following command:
+To install the EGRET and dataRetrieval packages you need to be using R 3.0 or greater. Then use the following command:
 
 	install.packages(c("dataRetrieval","EGRET"), 
 	repos=c("http://usgs-r.github.com","http://cran.us.r-project.org"),
 	dependencies=TRUE,
 	type="both")
+
 
 
 Background Information
@@ -56,113 +58,18 @@ The second is an application to nitrate data for 8 monitoring sites on the Missi
 
 The manual assumes that the user understands the concepts underlying WRTDS.  Thus, reading at least the first of these papers is necessary to understanding the manual.
 
-## Available Downloads
 
-* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/Documentation/draft+user+guide+for+EGRET+and+dataRetrieval+2014-04-14.pdf) (pdf)
+* [EGRET User Guide](https://github.com/USGS-R/EGRET/raw/master/inst/doc/draft+user+guide+for+EGRET+and+dataRetrieval+2014-04-14.pdf) (pdf)
 
-* [EGRET vignette](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET.pdf) (pdf)
+* [EGRET vignette](https://github.com/USGS-R/EGRET/raw/master/inst/doc/EGRET.pdf) (pdf)
 
-* [dataRetrieval vignette](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval.pdf) (pdf)
+* [dataRetrieval User Guide](https://github.com/USGS-R/dataRetrieval/raw/master/inst/doc/dataRetrieval.pdf) (pdf)
 
 * [WRTDS Water Quality Seminar July 2013](https://github.com/USGS-R/EGRET/raw/Documentation/WRTDS OWQ 10July2013.pdf) (pdf)
 
-* [dataRetrieval and EGRET short course, NWQMC 2014](https://github.com/USGS-R/EGRET/raw/Documentation/dataRetrieval+and+EGRET+short+course+NWQMC+2014.ppt) (ppt)
+* [WRTDS NWQMC course slides 2012](https://github.com/USGS-R/EGRET/raw/Documentation/WRTDS+NWQMC+course.pdf) (pdf)
 
 * [EGRET flowHistory presentation 2012](https://github.com/USGS-R/EGRET/raw/Documentation/EGRET+flowHistory+presentation.pdf) (pdf)
-
-
-Version updates
----------------
-####EGRET
-* Version 1.2.5 March14, 2014
-
-	* Added period of record control to all graphs and tables (with execption of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).
-	* Changed default color palette for contour plots
-	* Updated vignette.
-	* Added setupYears call within functions to generally eliminate the need for AnnualResults.
-	* Updated calculateMonthlyResults to give month, year, and decimal year.
-	* Continued to improve documentation.
-
-* Version 1.2.4 July 10, 2013
-
-	* Fixed a small leap year bug
-	* Improved ability to modify graphic functions
-	* Added dataframe returns to table functions
-
-* Version 1.2.3 February 21, 2013
-
-	* New estDailyFromSurfaces function utilizing "fields" package, written by Jeffrey Chanat. Greatly increases the speed of computations of the daily results. Two additional R packages are needed: fields and spam
-	* Improved documentation, especially example functions.
-	* runSurvReg modified to include the option of a very wide seasonal window (windowS), which has the effect of eliminating the influence of the seasonal weights.
-	* Progress indicators modified to be more informative.
-	* Fixed a calculation bug in function plotLogFluxPred.
-
-* Version 1.2.1 June 8, 2012
- 
-	* Differs only from 1.1.3 in two respects.  It adds four new functions to the flowHistory capability and makes one bug fix to WRTDS.  The four new flow History functions are: plot15 (makes an array of 15 plots for a given site - a matrix of 3 flow statistics (7-day min, mean, and 1-day max) versus 5 periods of analysis (annual, fall, winter, spring, and summer), plotSDLogQ (makes a plot of the running standard deviation of the Log Discharge versus time), plotFour (makes a set of four graphs: 1-day max, mean, 7-day min, and running standard deviation of the logs), and plotQTimeDaily (a way to plot discharge versus time, setup particularly to show flows above some threshold discharge).  The bug fix in WRTDS made no changes to calculations, it just prevents a crash in a situation where the user has shortened the length of the daily record.
-
-* Version 1.1.3	April 26, 2012
-	
-	* Differs only from the March 16, 2012 version 1.0.0 in a few small bug fixes and cosmetic changes in some graphics, improved saveResults function, and better formatting of help pages for the functions.
-
-
-* Version 1.0.0	March 16, 2012
-
-	* Contains the code for all WRTDS and flowHistory analysis, plus graph and tabular output.
-
-
-### dataRetrieval
-
-* Version 1.2.2:        July 10, 2013
-
-	* Added getDataAvailability function to find measured parameters and period of record information for a requested station.
-
-	* Added constructNWISURL function to get the URL that is used to retrieve the data.
-
-	* Added getSampleSTORET function to get STORET data directly in Sample dataframe form.
-
-	* Fixed a small leap year bug by changing day of year by making Feb. 29 always 59, and March 1st always 60 (even in non-leap years).
-
-* Version 1.2.1:	February 20, 2013
-
-	* Improved documentation, especially example functions.
-
-	* Improved vignette for a more complete walk-through.
-
-	* Expanded the capabilities to retrieve raw data from the web services.
-
-	* Added STORET data retrievals in getWQPData function
-
-* Version 1.0.5:	June 27, 2012
-
-	* Fixed a bug that caused problems when using mergeReport() without explicitly stating Daily and Sample.
-
-* Version 1.0.4:	June 19, 2012
-
-	* Censored QW data retrieval bug fixed
-
-* Version 1.0.3:	May 30, 2012
-
-	* R 2.15.0 bug fixed
-
-* Version 1.0.2:	May 24, 2012
-
-	* Sample data included modified to match the data in the EGRET package
-	* Bug fixed in populateData function.  
-
-* Version 1.0:	Feburary 23, 2012
-
-	* First full package for retrieving data for use in EGRET.  Includes data entry from USGS web services for water quality sample data, daily streamflow data, and metadata.
-
-### Manual
-* manual_4.doc:    June 8, 2012  
-	* Compared to previous versions (posted in April, 2012) this version has 
-		* Updated installation instructions (as of May 24, 2012)
-		* Information on four new functions in flowHistory, found in Sections 3 F,G,and H
-		* New text on Troubleshooting (Section 5)
-		* New text on Working with multiple versions of a data frame (Section 6)
-		* New text on sums of multiple analyses (Section 7)
-		* Guidance about running batch jobs (Section 8)
 
 
 Sample Workflow
@@ -180,62 +87,174 @@ This is a sample workflow for using WRTDS on the Choptank River at Greensboro MD
 
 	library(dataRetrieval)
 	library(EGRET)
-	sta<-"01491000"
-	param<-"00631"
-	StartDate<-"1979-09-01"
-	EndDate<-"2011-09-30"
-	Sample<-getSampleData(sta,param,StartDate,EndDate)
-	summary(Sample)
-	length(Sample$Date)
-	Sample<-removeDuplicates()
-	length(Sample$Date)
-	Daily<-getDVData(sta,"00060",StartDate,EndDate)
-	summary(Daily)
-	Sample<-mergeReport()
-	INFO<-getMetaData(sta,param)
-	INFO
+	
+	############################
+	# Gather discharge data:
+	siteID <- "01491000" #Choptank River at Greensboro, MD
+	startDate <- "" #Gets earliest date
+	endDate <- "2011-09-30"
+	# Gather sample data:
+	parameter_cd<-"00631" #5 digit USGS code
+	Sample <- getSampleData(siteID,parameter_cd,startDate,endDate)
+	#Gets earliest date from Sample record:
+	#This is just one of many ways to assure the Daily record
+	#spans the Sample record
+	startDate <- min(as.character(Sample$Date)) 
+	# Gather discharge data:
+	Daily <- getDVData(siteID,"00060",startDate,endDate)
+	# Gather site and parameter information:
+	
+	# Here user must input some values for
+	# the default (interactive=TRUE)
+	INFO<- getMetaData(siteID,parameter_cd)
+	INFO$shortName <- "Choptank River at Greensboro, MD"
+	
+	# Merge discharge with sample data:
+	Sample <- mergeReport()
+	############################
+	
+	############################
+	# Check sample data:
+	boxConcMonth()
+	boxQTwice()
+	plotConcTime()
+	plotConcQ()
 	multiPlotDataOverview()
+	############################
+	
+	############################
+	# Run WRTDS model:
 	modelEstimation()
-	AnnualResults<-setupYears()
-	plotConcHist(1975,2012)
-	plotFluxHist(1975,2012,fluxUnit=5)
-	tableResults(qUnit=1,fluxUnit=5)
-	tableChange(fluxUnit=5,yearPoints=c(1980,1995,2011))
-	fluxBiasMulti(qUnit=1,fluxUnit=1,moreTitle="WRTDS")
-	plotFluxTimeDaily(1998,2005)
-	plotFluxTimeDaily(2010,2011.75)
-	plotContours(1980,2012,5,1000,qUnit=1,contourLevels=seq(0,2,0.25))
-	plotDiffContours(1980,2011,5,1000,1,qUnit=1)
-	plotConcQSmooth("1984-04-01","1995-04-01","2008-04-01",30,2000,qUnit=1)
-	plotContours(1980,2012,5,1000,qUnit=1,whatSurface=2)
+	############################
+	
+	############################
+	#Check model results:
+	
+	#Require Sample + INFO:
+	plotConcTimeDaily()
+	plotFluxTimeDaily()
+	plotConcPred()
+	plotFluxPred()
 	plotResidPred()
 	plotResidQ()
-	savePath<-"/Users/rhirsch/Desktop/"** modify this for your own computer file structure
+	plotResidTime()
+	boxResidMonth()
+	boxConcThree()
+	
+	#Require Daily + INFO:
+	plotConcHist()
+	plotFluxHist()
+	
+	# Multi-line plots:
+	date1 <- "2000-09-01"
+	date2 <- "2005-09-01"
+	date3 <- "2009-09-01"
+	qBottom<-100
+	qTop<-5000
+	plotConcQSmooth(date1, date2, date3, qBottom, qTop, 
+	                   concMax=2,qUnit=1)
+	q1 <- 10
+	q2 <- 25
+	q3 <- 75
+	centerDate <- "07-01"
+	yearEnd <- 2009
+	yearStart <- 2000
+	plotConcTimeSmooth(q1, q2, q3, centerDate, yearStart, yearEnd)
+	
+	# Multi-plots:
+	fluxBiasMulti()
+	
+	#Contour plots:
+	clevel<-seq(0,2,0.5)
+	maxDiff<-0.8
+	yearStart <- 2000
+	yearEnd <- 2010
+	
+	plotContours(yearStart,yearEnd,qBottom,qTop, 
+	             contourLevels = clevel,qUnit=1)
+	plotDiffContours(yearStart,yearEnd,
+	                 qBottom,qTop,maxDiff,qUnit=1)
+	# modify this for your own computer file structure
+	savePath<-"/Users/rhirsch/Desktop/" 
 	saveResults(savePath)
 
-This is a sample workflow for a flowHistory application for the Mississippi River at Keokuk, Iowa for the entire record.
+This is a sample workflow for a flowHistory application for the entire record.
 
 	library(dataRetrieval)
 	library(EGRET)
-	sta<-"05474500"
-	param<-"00060"
-	Daily<-getDVData(sta,param,"","")
-	summary(Daily)
-	INFO<-getMetaData(sta,param)
-	INFO<-setPA()
-	annualSeries<-makeAnnualSeries()
-	plotFlowSingle(istat=5,qUnit=4)
-	printSeries(istat=5,qUnit=4)
-	tableFlowChange(istat=5,yearPoints=c(1880,1930,1970,2010))
-	plotFourStats(qUnit=4)
-	INFO<-setPA(paStart=12,paLong=3)
-	annualSeries<-makeAnnualSeries()
-	plotFlowSingle(istat=1,qUnit=4)
-	plotFlowSingle(istat=7,qUnit=4)
-	tableFlowChange(istat=5,yearPoints=c(1880,1930,1970,2010))
-	plotFourStats(qUnit=4)
-	savePath<-"/Users/rhirsch/Desktop/"** modify this for your own computer file structure
+	
+	# Flow history analysis
+	############################
+	# Gather discharge data:
+	siteID <- "01491000" #Choptank River at Greensboro, MD
+	startDate <- "" # Get earliest date
+	endDate <- "" # Get latest date
+	Daily <- getDVData(siteID,"00060",startDate,endDate)
+	# Gather site and parameter information:
+	# Here user must input some values for
+	# the default (interactive=TRUE)
+	INFO<- getMetaData(siteID,"00060")
+	INFO$shortName <- "Choptank River at Greensboro, MD"
+	############################
+	
+	############################
+	# Check flow history data:
+	annualSeries <- makeAnnualSeries()
+	plotFlowSingle(istat=7,qUnit="thousandCfs")
+	plotSDLogQ()
+	plotQTimeDaily(qLower=1,qUnit=3)
+	plotFour(qUnit=3)
+	plotFourStats(qUnit=3)
+	############################
+
+	# modify this for your own computer file structure:
+	savePath<-"/Users/rhirsch/Desktop/" 
 	saveResults(savePath)
 
 
- 
+Version updates
+---------------
+
+####EGRET
+
+* Version 1.2.5 March 14, 2014
+
+	* Added period of record control to all graphs and tables (with execption of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).
+	* Changed default color palette for contour plots
+	* Updated vignette.
+	* Added setupYears call within functions to generally eliminate the need for AnnualResults.
+	* Updated calculateMonthlyResults to give month, year, and decimal year.
+	* Continued to improve documentation.
+
+* Version 1.2.4 July 10, 2013
+
+* Version 1.2.3 February 21, 2013
+
+* Version 1.2.1 June 8, 2012
+
+* Version 1.1.3	April 26, 2012
+
+* Version 1.0.0	March 16, 2012
+
+
+### dataRetrieval
+
+* Version 1.2.2:        July 10, 2013
+
+	* Added getDataAvailability function to find measured parameters and period of record information for a requested station.
+
+	* Added constructNWISURL function to get the URL that is used to retrieve the data.
+
+	* Added getSampleSTORET function to get STORET data directly in Sample dataframe form.
+
+	* Fixed a small leap year bug by changing day of year by making Feb. 29 always 59, and March 1st always 60 (even in non-leap years).
+
+* Version 1.0.5:	June 27, 2012
+
+* Version 1.0.4:	June 19, 2012
+
+* Version 1.0.3:	May 30, 2012
+
+* Version 1.0.2:	May 24, 2012
+
+* Version 1.0.0:	February 23, 2012
