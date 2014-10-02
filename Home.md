@@ -15,13 +15,16 @@ Overview of EGRET:  The following are 4 major features of EGRET.
 
 4. It has a streamflow history component, not related to water quality, that is not a part of WRTDS, but uses some similar concepts and shares some of the basic software and data structures.  This component, called flowHistory provides a variety of table and graphical outputs looking only at flow statistics (like annual mean, annual 7-day low flow, annual 1-day maximum, or seasonal versions of these) all based on time-series smoothing.  It is designed to be used in long-term studies of streamflow change (associated with climate or land use or water use change) and works best for daily streamflow data sets of 50 years or longer.   It is put together with the WRTDS method because it uses the same data retrieval infrastructure as WRTDS and the same data structure.  
 
+Please visit the wiki for more information:
+[EGRET Wiki](https://github.com/USGS-R/EGRET/wiki)
+
 Disclaimer
 ----------
-This software is in the public domain because it contains materials that originally came from the United States Geological Survey, an agency of the United States Department of Interior. For more information, see the official USGS copyright policy at [http://www.usgs.gov/visual-id/credit_usgs.html#copyright](http://www.usgs.gov/visual-id/credit_usgs.html#copyright)
+This software is in the public domain because it contains materials that originally came from the U.S. Geological Survey  (USGS), an agency of the United States Department of Interior. For more information, see the official USGS copyright policy at [http://www.usgs.gov/visual-id/credit_usgs.html#copyright](http://www.usgs.gov/visual-id/credit_usgs.html#copyright)
 
-Although this software program has been used by the U.S. Geological Survey (USGS), no warranty, expressed or implied, is made by the USGS or the U.S. Government as to the accuracy and functioning of the program and related program material nor shall the fact of distribution constitute any such warranty, and no responsibility is assumed by the USGS in connection therewith.
+Although this software program has been used by the USGS, no warranty, expressed or implied, is made by the USGS or the U.S. Government as to the accuracy and functioning of the program and related program material nor shall the fact of distribution constitute any such warranty, and no responsibility is assumed by the USGS in connection therewith.
 
-This software is provided "AS IS".
+This software is provided "AS IS."
 
 Subscribe
 ---------
@@ -64,9 +67,9 @@ Sample Workflow
 Load data from web services:
 
 	library(dataRetrieval)
-	Daily <- getDVData("06934500","00060","1979-10-01","2010-09-30")
-	Sample <-getSampleData("06934500","00631","1970-10-01","2011-09-30")
-	INFO <-getMetaData("06934500","00631", interactive=FALSE)
+	Daily <- getNWISDaily("06934500","00060","1979-10-01","2010-09-30")
+	Sample <-getNWISSample("06934500","00631","1970-10-01","2011-09-30")
+	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
 	Sample <-mergeReport(Daily, Sample)
 
 This is a sample workflow for using WRTDS on the Choptank River at Greensboro MD, for Nitrate:
@@ -81,18 +84,18 @@ This is a sample workflow for using WRTDS on the Choptank River at Greensboro MD
 	endDate <- "2011-09-30"
 	# Gather sample data:
 	parameter_cd<-"00631" #5 digit USGS code
-	Sample <- getSampleData(siteID,parameter_cd,startDate,endDate)
+	Sample <- getNWISSample(siteID,parameter_cd,startDate,endDate)
 	#Gets earliest date from Sample record:
 	#This is just one of many ways to assure the Daily record
 	#spans the Sample record
 	startDate <- min(as.character(Sample$Date)) 
 	# Gather discharge data:
-	Daily <- getDVData(siteID,"00060",startDate,endDate)
+	Daily <- getNWISDaily(siteID,"00060",startDate,endDate)
 	# Gather site and parameter information:
 	
 	# Here user must input some values for
 	# the default (interactive=TRUE)
-	INFO<- getMetaData(siteID,parameter_cd)
+	INFO<- getNWISInfo(siteID,parameter_cd)
 	INFO$shortName <- "Choptank River at Greensboro, MD"
 	
 	# Merge discharge with sample data:
@@ -175,11 +178,11 @@ This is a sample workflow for a flowHistory application for the entire record.
 	siteID <- "01491000" #Choptank River at Greensboro, MD
 	startDate <- "" # Get earliest date
 	endDate <- "" # Get latest date
-	Daily <- getDVData(siteID,"00060",startDate,endDate)
+	Daily <- getNWISDaily(siteID,"00060",startDate,endDate)
 	# Gather site and parameter information:
 	# Here user must input some values for
 	# the default (interactive=TRUE)
-	INFO<- getMetaData(siteID,"00060")
+	INFO<- getNWISInfo(siteID,"00060")
 	INFO$shortName <- "Choptank River at Greensboro, MD"
 	############################
 	
@@ -222,25 +225,3 @@ Version updates
 
 * Version 1.0.0	March 16, 2012
 
-
-### dataRetrieval
-
-* Version 1.2.2:        July 10, 2013
-
-	* Added getDataAvailability function to find measured parameters and period of record information for a requested station.
-
-	* Added constructNWISURL function to get the URL that is used to retrieve the data.
-
-	* Added getSampleSTORET function to get STORET data directly in Sample dataframe form.
-
-	* Fixed a small leap year bug by changing day of year by making Feb. 29 always 59, and March 1st always 60 (even in non-leap years).
-
-* Version 1.0.5:	June 27, 2012
-
-* Version 1.0.4:	June 19, 2012
-
-* Version 1.0.3:	May 30, 2012
-
-* Version 1.0.2:	May 24, 2012
-
-* Version 1.0.0:	February 23, 2012
