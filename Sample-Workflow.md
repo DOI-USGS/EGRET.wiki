@@ -4,9 +4,9 @@ Sample Workflow
 Load data from web services:
 
 	library(dataRetrieval)
-	Daily <- getDVData("06934500","00060","1979-10-01","2010-09-30")
-	Sample <-getSampleData("06934500","00631","1970-10-01","2011-09-30")
-	INFO <-getMetaData("06934500","00631", interactive=FALSE)
+	Daily <- getNWISDaily("06934500","00060","1979-10-01","2010-09-30")
+	Sample <-getNWISSample("06934500","00631","1970-10-01","2011-09-30")
+	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
 	Sample <-mergeReport(Daily, Sample)
 
 This is a sample workflow for using WRTDS on the Choptank River at Greensboro MD, for Nitrate:
