@@ -174,6 +174,14 @@ This is a sample workflow for a flowHistory application for the entire record.
 	saveResults(savePath)
 
 
+Subscribe
+---------
+Please email questions, comments, and feedback to: 
+egret_comments@usgs.gov
+
+Additionally, to subscribe to an email list concerning updates to these R packages, please send a request to egret_comments@usgs.gov.
+
+
 Version updates
 ---------------
 
@@ -206,10 +214,4 @@ Although this software program has been used by the USGS, no warranty, expressed
 
 This software is provided "AS IS."
 
-Subscribe
----------
-Please email questions, comments, and feedback to: 
-egret_comments@usgs.gov
-
-Additionally, to subscribe to an email list concerning updates to these R packages, please send a request to egret_comments@usgs.gov.
 
