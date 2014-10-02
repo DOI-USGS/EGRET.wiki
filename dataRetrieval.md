@@ -1,9 +1,7 @@
 `dataRetrieval`
 =============
 
-R package source for data retrieval specifically for the EGRET R package:
-
-Please visit the EGRET wiki for more information:
+R package for data retrieval of water quality and hydrology data. This package was designed to integrate with the `EGRET` package. Please visit the `EGRET` wiki for more information:
 [EGRET Wiki](https://github.com/USGS-R/EGRET/wiki)
 
 
