@@ -28,5 +28,9 @@ The following sample workflow shows a basic flow history analysis:
 
 ![alt tag](https://raw.githubusercontent.com/USGS-R/EGRET/gh-pages/images/plotFlowSingle.png)
 
+![alt tag](https://raw.githubusercontent.com/USGS-R/EGRET/gh-pages/images/flowTrends.png)
+
+![alt tag](https://raw.githubusercontent.com/USGS-R/EGRET/gh-pages/images/plotFour.png)
+
 
 
