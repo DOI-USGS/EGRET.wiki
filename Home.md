@@ -191,18 +191,22 @@ Additionally, to subscribe to an email list concerning updates to these R packag
 Version updates
 ---------------
 
-####EGRET
+###EGRET 1.3.0
 
-* Version 1.2.5 March 14, 2014
+* July 31, 2014
+* Added alternative runSurvReg option, which deals with edge effects of the model.The modified method tends to reduce curvature near the start and end of record.
 
-	* Added period of record control to all graphs and tables (with execption of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).
-	* Changed default color palette for contour plots
-	* Updated vignette.
-	* Added setupYears call within functions to generally eliminate the need for AnnualResults.
-	* Updated calculateMonthlyResults to give month, year, and decimal year.
-	* Continued to improve documentation.
+###EGRET 1.2.5 
+* March 14, 2014
+* Added period of record control to all graphs and tables (with execption of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).
+* Changed default color palette for contour plots
+* Updated vignette.
+* Added setupYears call within functions to generally eliminate the need for AnnualResults.
+* Updated calculateMonthlyResults to give month, year, and decimal year.
+* Continued to improve documentation.
 
-* Version 1.2.4 July 10, 2013
+###EGRET 1.2.4
+* July 10, 2013
 
 * Version 1.2.3 February 21, 2013
 
