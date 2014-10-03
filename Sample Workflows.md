@@ -9,7 +9,7 @@ Load data from web services:
 	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
 	Sample <-mergeReport(Daily, Sample)
 
-This is a sample workflow for using a WRTDS estimation on the Choptank River at Greensboro MD, for Nitrate:
+This is a sample workflow for a WRTDS trend analysis using `EGRET` on the Choptank River at Greensboro MD, for Nitrate:
 
 	library(dataRetrieval)
 	library(EGRET)
