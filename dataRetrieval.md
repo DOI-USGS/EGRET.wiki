@@ -9,18 +9,19 @@ R package for data retrieval of water quality and hydrology data. This package w
 
 |Information Source | Site Query | Meta Data | Data |
 | -------------| -------------| ------------- |:-------------|
-|NWIS | `getNWISSites` | `getNWISInfo` | `getNWISData` |
-| | `getNWISDataAvailability` | `getNWISSiteInfo` | `getNWISDaily` |
-| | | `getNWISPcodeInfo` | `getNWISSample` |
+|NWIS | `getNWISSites` | `getNWISInfo`* | `getNWISData` |
+| | `getNWISDataAvailability` | `getNWISSiteInfo` | `getNWISDaily`* |
+| | | `getNWISPcodeInfo` | `getNWISSample`* |
 | | | | `getNWISdvData` |
 | | | | `getNWISunitData` |
 | | | | `getNWISqwData` |
-| Water Quality Portal | `getWQPSites` | `getWQPInfo` | `getWQPSample` |
+| Water Quality Portal | `getWQPSites` | `getWQPInfo`* | `getWQPSample`* |
 | | | | `getWQPqwData` |
 | | | | `getWQPData` |
-| User-supplied files | | `getUserInfo` | `getUserDaily` |
-| | | | `getUserSample` |
+| User-supplied files | | `getUserInfo`* | `getUserDaily`* |
+| | | | `getUserSample`* |
 
+* Designed specifically to provide dataframes suitable for use by the `EGRET` package.
 
 
 ##Package Installation
