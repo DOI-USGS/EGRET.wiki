@@ -21,7 +21,7 @@ R package for data retrieval of water quality and hydrology data. This package w
 | User-supplied files | | `getUserInfo`* | `getUserDaily`* |
 | | | | `getUserSample`* |
 
-* Designed specifically to provide dataframes suitable for use by the `EGRET` package.
+`* Designed specifically to provide dataframes suitable for use by the `EGRET` package.
 
 
 ##Package Installation
