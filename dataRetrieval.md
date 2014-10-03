@@ -4,6 +4,24 @@
 R package for data retrieval of water quality and hydrology data. This package was designed to integrate with the `EGRET` package. Please visit the `EGRET` wiki for more information:
 [EGRET Wiki](https://github.com/USGS-R/EGRET/wiki)
 
+## Function Overview
+
+
+|Information Source | Site Query | Meta Data | Data |
+| -------------| -------------| ------------- |:-------------|
+|NWIS | `getNWISSites` | `getNWISInfo` | `getNWISData` |
+| | `getNWISDataAvailability` | `getNWISSiteInfo` | `getNWISDaily` |
+| | | `getNWISPcodeInfo` | `getNWISSample` |
+| | | | `getNWISdvData` |
+| | | | `getNWISunitData` |
+| | | | `getNWISqwData` |
+| Water Quality Portal | `getWQPSites` | `getWQPInfo` | `getWQPSample` |
+| | | | `getWQPqwData` |
+| | | | `getWQPData` |
+| User-supplied files | | `getUserInfo` | `getUserDaily` |
+| | | | `getUserSample` |
+
+
 
 ##Package Installation
 To install the dataRetrieval package, you must be using R 3.0 or greater and run the following command:
