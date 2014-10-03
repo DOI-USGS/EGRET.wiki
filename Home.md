@@ -13,6 +13,9 @@ The link for the official USGS publication user guide is here:
 
 *Awaiting final edits, expected to be published very soon
 
+An recent presentation on an overview of `dataRetrieval` and `EGRET` can be found here:
+[dataRetrieval and EGRET 2014-10-07.pdf](https://github.com/USGS-R/EGRET/blob/gh-pages/images/dataRetrieval%20and%20EGRET%202014-10-07.pdf?raw=true)
+
 Package Installation
 ---------------------------------
 
