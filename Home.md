@@ -27,7 +27,7 @@ To install the `EGRET` and `dataRetrieval` packages you need to be using R 3.0 o
 Background Information
 ----------------------
 
-WRTDS is a method of analysis for long-term surface water quality data.  It is intended for use with data sets of more than about 200 observations of water quality over a time span of about 20 years or more.  There also needs to be a daily time series of streamflow data covering the entire period of the water quality data collection.  The method can be used with somewhat smaller data sets, but it will not work with less than 100 water quality observations.  The best way to learn about the WRTDS approach and to see examples of its application to multiple large data sets is to read two journal articles.  Both are available, for free, from the journals in which they were published.
+WRTDS is a method of analysis for long-term surface water quality data to evaluate trends and average concentrations and fluxes. It is intended for use with data sets of more than about 200 observations of water quality over a time span of about 20 years or more, but can be used with somewhat shorter data sets. There also needs to be a daily time series of streamflow data covering the entire period of the water quality data collection. The method can be used with smaller data sets, but some adjustments by the user are needed to make it work with less than 100 water quality observations. The best way to learn about the WRTDS approach and to see examples of its application to multiple large data sets is to read two journal articles. Both are available, for free, from the journals in which they were published.
 
 The first relates to nitrate and total phosphorus data for 9 rivers draining to Chesapeake Bay:
 
@@ -51,7 +51,7 @@ Load data from web services:
 	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
 	Sample <-mergeReport(Daily, Sample)
 
-This is a sample workflow for using `EGRET` on the Choptank River at Greensboro MD, for Nitrate:
+This is a sample workflow for a WRTDS trend analysis using `EGRET` on the Choptank River at Greensboro MD, for Nitrate:
 
 	library(dataRetrieval)
 	library(EGRET)
@@ -194,11 +194,12 @@ Version updates
 ###EGRET 1.3.0
 
 * July 31, 2014
-* Added alternative runSurvReg option, which deals with edge effects of the model.The modified method tends to reduce curvature near the start and end of record.
+* Modified the smoothing algorithm in flowHistory and WRTDS to reduce "edge effects".  New smoother is the default, but original method is still available (see User Guide for details). The modified method tends to reduce curvature near the start and end of record.  It has no effect during the middle years of the data set.
+
 
 ###EGRET 1.2.5 
 * March 14, 2014
-* Added period of record control to all graphs and tables (with execption of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).
+* Added period of analysis control to all graphs and tables (with exception of plotContours, plotDiffContours, plotConcQSmooth, and plotConcTimeSmooth).  This allows these outputs to be limited to specific months of the year as determined by the user.
 * Changed default color palette for contour plots
 * Updated vignette.
 * Added setupYears call within functions to generally eliminate the need for AnnualResults.
