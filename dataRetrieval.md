@@ -6,32 +6,38 @@ R package for data retrieval of water quality and hydrology data. This package w
 
 ## Function Overview
 
+Retrieval functions for USGS and EPA hydrologic and water quality data.
 
-|Information Source | Site Query | Meta Data | Data |
-| -------------| -------------| ------------- |:-------------|
-|NWIS | `getNWISSites` | `getNWISInfo`* | `getNWISData` |
-| | `getNWISDataAvailability` | `getNWISSiteInfo` | `getNWISDaily`* |
-| | | `getNWISPcodeInfo` | `getNWISSample`* |
-| | | | `getNWISdvData` |
-| | | | `getNWISunitData` |
-| | | | `getNWISqwData` |
-| Water Quality Portal | `getWQPSites` | `getWQPInfo`* | `getWQPSample`* |
-| | | | `getWQPqwData` |
-| | | | `getWQPData` |
-| User-supplied files | | `getUserInfo`* | `getUserDaily`* |
-| | | | `getUserSample`* |
+## Function Overview
 
-`* Designed specifically to provide dataframes suitable for use by the `EGRET` package.
+Web service retrieval functions:
+
+|Function | Inputs | Description | 
+| -------------| ------------------------|:-------------|
+|`readNWISdata` | `...`, service | NWIS data using user-specified queries |
+|`readNWISdv` | `Common 3`, parameter code, statCd | NWIS daily data with `Common` query |
+|`readNWISqw` | `Common 3`, parameter code, expanded | NWIS water quality data with `Common` query |
+|`readNWISuv` | `Common 3`, parameter code | NWIS instantaneous data with `Common` query |
+|`readNWISpCode` | parameterCd | NWIS parameter code information |
+|`readNWISgwl` | `Common 3` | NWIS groundwater level data with `Common` query |
+|`readNWISpeak` | `Common 3` | NWIS peak flow data with `Common` query |
+|`readNWISmeas` | `Common 3` | NWIS surface-water measurement data with `Common` query |
+|`readNWISrating` | siteNumber, type | NWIS rating table for an active USGS streamgage |
+|`readNWISsite` | siteNumber | NWIS site information |
+|`whatNWISsites` | `...` | NWIS site search using user-specified queries |
+|`whatNWISdata` | siteNumber, service | NWIS data availability, including period of record and count |
+|`readWQPdata` | `...` | WQP data using user-specified queries |
+|`readWQPqw` | `Common 3` | WQP data with `Common 3` query and either parameter code or characteristic name|
+|`whatWQPsites` | `...` | WQP site search using user-specified queries |
+
+* `Common 3` = siteNumber, startDate, endDate
 
 
 ##Package Installation
 To install the dataRetrieval package, you must be using R 3.0 or greater and run the following command:
-
-	install.packages("dataRetrieval", 
-	  repos=c("http://usgs-r.github.com","http://cran.us.r-project.org"),
-	  dependencies=TRUE,
-	  type="both")
-
+```R
+	install.packages("dataRetrieval")
+```
 
 ##Version updates
 ---------------
@@ -76,13 +82,13 @@ Changed WaterML2 rbind fill from plyr function to dplyr. Removed plyr import, ad
 ##Sample Workflow
 
 Load data from web services:
-
+```R
 	library(dataRetrieval)
 	Daily <- getNWISDaily("06934500","00060","1979-10-01","2010-09-30")
 	Sample <-getNWISSample("06934500","00631","1970-10-01","2011-09-30")
 	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
 	Sample <-mergeReport(Daily, Sample)
-
+```
 
 ##Subscribe
 Please email questions, comments, and feedback to: 
