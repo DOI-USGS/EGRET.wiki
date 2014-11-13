@@ -1,12 +1,15 @@
 For those of you who have been using `EGRET` and `dataRetrieval` already the major changes to be aware of are these:  
 
-1) the names of all of the functions used to retrieve data have changed.  Here is a "crosswalk table of the old function names and the new ones":
+1) the names of all of the functions used to retrieve data have changed.  Here is a crosswalk table of the old function names and the new ones:
 
 |Old function name | Current function name |
 |-----------------|:-------------------|
 |getDVData | `readNWISDaily` |
 |getSampleData | `readNWISSample` |
 |getMetaData | `readNWISInfo` and `readUserInfo` |
+|getSTORETSampleData | `readWQPSample` |
+|getSampleDataFromFile | `readUserSample` |
+|getDailyDataFromFile | `readUserDaily` |
 
 
 Current retrieval functions:
