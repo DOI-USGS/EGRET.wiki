@@ -50,7 +50,7 @@ Sample Workflow
 
 Load data from web services:
 ```R
-	library(dataRetrieval)
+	library(EGRET)
 	Daily <- getNWISDaily("06934500","00060","1979-10-01","2010-09-30")
 	Sample <-getNWISSample("06934500","00631","1970-10-01","2011-09-30")
 	INFO <-getNWISInfo("06934500","00631", interactive=FALSE)
