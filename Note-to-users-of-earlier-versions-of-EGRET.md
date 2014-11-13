@@ -2,9 +2,18 @@ For those of you who have been using `EGRET` and `dataRetrieval` already the maj
 
 1) the names of all of the functions used to retrieve data have changed.  Here is a "crosswalk table of the old function names and the new ones":
 
-|Information Source | Meta Data | Data |
+|Old function name | Current function name |
+|-----------------|:-------------------|
+|getDVData | `readNWISDaily` |
+|getSampleData | `readNWISSample` |
+|getMetaData | `readNWISInfo` and `readUserInfo` |
+
+
+Current retrieval functions:
+
+|Information Source | Meta Data | Data | 
 | -------------| -------------| ------------- |:-------------|
-|NWIS | `getNWISInfo` | `getNWISSample` |
+|NWIS | `getNWISInfo` | `getNWISSample` | 
 |  |  | `getNWISDaily` |
 | Water Quality Portal  | `getWQPInfo`| `getWQPSample` |
 | User-supplied files | `getUserInfo` | `getUserDaily`|
