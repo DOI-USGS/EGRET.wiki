@@ -11,7 +11,7 @@ The link for the official USGS publication user guide is here:
 
 [http://pubs.usgs.gov/tm/04/a10/](http://pubs.usgs.gov/tm/04/a10/)
 
-Note: The "official EGRET User Guide" currently (2014-11-12) shows a workflow that has been superseded by the workflow now used in `EGRET` and `dataRetrieval` software.. However the science and math is the User Guide is correct. The User
+Note: The "official EGRET User Guide" currently (2014-11-12) shows a workflow that has been superseded by the workflow now used in `EGRET` and `dataRetrieval` software. However the science and math is the User Guide is correct. The User
 Guide is in the process of being updated and will be available at the URL shown above in the near future.
 
 An recent presentation on an overview of `dataRetrieval` and `EGRET` can be found here:
@@ -22,9 +22,7 @@ Package Installation
 
 To install the `EGRET` and `dataRetrieval` packages you need to be using R 3.0 or greater. Then use the following command:
 ```R
-	install.packages(c("dataRetrieval","EGRET"), 
-	    repos=c("http://usgs-r.github.com","http://cran.us.r-project.org"),
-	    dependencies=TRUE)
+	install.packages(c("dataRetrieval","EGRET"))
 ```
 
 
