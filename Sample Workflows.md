@@ -117,11 +117,11 @@ This is a sample workflow for a flowHistory application for the entire record.
 	siteID <- "01491000" #Choptank River at Greensboro, MD
 	startDate <- "" # Get earliest date
 	endDate <- "" # Get latest date
-	Daily <- getNWISDaily(siteID,"00060",startDate,endDate)
+	Daily <- readNWISDaily(siteID,"00060",startDate,endDate)
 	# Gather site and parameter information:
 	# Here user must input some values for
 	# the default (interactive=TRUE)
-	INFO<- getNWISInfo(siteID,"00060")
+	INFO<- readNWISInfo(siteID,"00060")
 	INFO$shortName <- "Choptank River at Greensboro, MD"
         eList <- as.egret(INFO, Daily, NA, NA)
 	############################
