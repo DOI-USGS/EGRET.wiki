@@ -15,7 +15,7 @@ Note: The "official EGRET User Guide" currently (2014-11-12) shows a workflow th
 Guide is in the process of being updated and will be available at the URL shown above in the near future.
 
 An recent presentation on an overview of `dataRetrieval` and `EGRET` can be found here:
-[dataRetrieval and EGRET 2014-11-20.pdf](https://github.com/USGS-R/EGRET/blob/gh-pages/images/dataRetrieval%20and%20EGRET%202014-11-20.pdf?raw=true)
+[dataRetrieval and EGRET 2014-11-20.pdf](https://github.com/USGS-R/EGRET/blob/gh-pages/images/dataRetrieval%20&%20EGRET%202014-11-20.pdf?raw=true)
 
 Package Installation
 ---------------------------------
