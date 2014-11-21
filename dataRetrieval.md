@@ -8,9 +8,7 @@ R package for data retrieval of water quality and hydrology data. This package w
 
 Retrieval functions for USGS and EPA hydrologic and water quality data.
 
-## Function Overview
 
-Web service retrieval functions:
 
 |Function | Inputs | Description | 
 | -------------| ------------------------|:-------------|
