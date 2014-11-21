@@ -11,17 +11,6 @@ For those of you who have been using `EGRET` and `dataRetrieval` be aware of the
 |getSampleDataFromFile | `readUserSample` |
 |getDailyDataFromFile | `readUserDaily` |
 
-
-Current retrieval functions:
-
-|Information Source | Meta Data | Data | 
-| -------------| -------------| ------------- |:-------------|
-|NWIS | `getNWISInfo` | `getNWISSample` | 
-|  |  | `getNWISDaily` |
-| Water Quality Portal  | `getWQPInfo`| `getWQPSample` |
-| User-supplied files | `getUserInfo` | `getUserDaily`|
-| | | `getUserSample` |
-
 2.  If you have already created a workspace with the old software and would like to go back into EGRET and use it, you will need to create a list which contains the primary objects used by EGRET.  Assuming that you already have three data frames: INFO, Daily, and Sample, what you need to do after you have loaded the workspace is give the command:
 ```R
 eList <- as.egret(INFO,Daily,Sample,NA)
