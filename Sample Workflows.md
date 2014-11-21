@@ -22,18 +22,18 @@ This is a sample workflow for a WRTDS trend analysis using `EGRET` on the Chopta
 	endDate <- "2011-09-30"
 	# Gather sample data:
 	parameter_cd<-"00631" #5 digit USGS code
-	Sample <- getNWISSample(siteID,parameter_cd,startDate,endDate)
+	Sample <- readNWISSample(siteID,parameter_cd,startDate,endDate)
 	#Gets earliest date from Sample record:
 	#This is just one of many ways to assure the Daily record
 	#spans the Sample record
 	startDate <- min(as.character(Sample$Date)) 
 	# Gather discharge data:
-	Daily <- getNWISDaily(siteID,"00060",startDate,endDate)
+	Daily <- readNWISDaily(siteID,"00060",startDate,endDate)
 	# Gather site and parameter information:
 	
 	# Here user must input some values for
 	# the default (interactive=TRUE)
-	INFO<- getNWISInfo(siteID,parameter_cd)
+	INFO<- readNWISInfo(siteID,parameter_cd)
 	INFO$shortName <- "Choptank River near Greensboro, MD"
 	
 	# Merge discharge with sample data:
