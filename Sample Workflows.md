@@ -7,7 +7,7 @@ Load data from web services:
 	library(EGRET)
 	Daily <- readNWISDaily("06934500","00060","1979-10-01","2010-09-30")
 	Sample <-readNWISSample("06934500","00631","1970-10-01","2011-09-30")
-	INFO <-readNWISInfo("06934500","00631", interactive=FALSE)
+	INFO <-readNWISInfo("06934500","00631")
 	eList <-mergeReport(INFO, Daily, Sample)
 ```
 
