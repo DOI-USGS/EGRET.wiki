@@ -39,6 +39,13 @@ Please see the following link for information on converting deprecated workflow:
 
 [link](https://github.com/USGS-R/EGRET/wiki/Note-to-users-of-earlier-versions-of-EGRET)
 
+Reporting bugs
+----------------
+
+Please report any bugs on the Issues page:
+
+[https://github.com/USGS-R/EGRET/issues](https://github.com/USGS-R/EGRET/issues)
+
 Background Information
 ----------------------
 
