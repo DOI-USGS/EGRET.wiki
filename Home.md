@@ -11,8 +11,7 @@ The link for the official USGS publication user guide is here:
 
 [http://pubs.usgs.gov/tm/04/a10/](http://pubs.usgs.gov/tm/04/a10/)
 
-Note: The "official EGRET User Guide" currently (2014-11-12) shows a workflow that has been superseded by the workflow now used in `EGRET` and `dataRetrieval` software. However the science and math is the User Guide is correct. The User
-Guide is in the process of being updated and will be available at the URL shown above in the near future.
+Note: The "official EGRET User Guide" currently (2014-11-12) shows a workflow that has been superseded by the workflow now used in `EGRET` and `dataRetrieval` software. However the science and math is the User Guide is correct. The User Guide is in the process of being updated and will be available at the URL shown above in the near future. 
 
 An recent presentation on an overview of `dataRetrieval` and `EGRET` can be found here:
 [dataRetrieval and EGRET 2014-11-20.pdf](https://github.com/USGS-R/EGRET/blob/gh-pages/images/dataRetrieval%20&%20EGRET%202014-11-20.pdf?raw=true)
@@ -31,6 +30,7 @@ To install the `EGRET` and `dataRetrieval` packages from CRAN use the following 
 ```R
 	install.packages(c("dataRetrieval","EGRET"))
 ```
+Both of these installation instructions use the "new" workflow, as shown here on the wiki, as well as described in the vignettes.
 
 Note to users of earlier versions of `EGRET`
 ----------------------
