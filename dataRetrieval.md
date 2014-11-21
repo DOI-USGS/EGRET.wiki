@@ -41,24 +41,21 @@ To install the dataRetrieval package, you must be using R 3.0 or greater and run
 
 ##Version updates
 ---------------
-###dataRetrieval 1.4.0-in developement
-Changed naming convention:
-
-
+###dataRetrieval 2.0.0
+The following functions were renamed, and moved from the `dataRetrieval` package to the `EGRET` package.
 
 |Original Name | New Name |
 | ------------- |:-------------|
-|getDVData | getNWISDaily |
-|getSampleData  |     getNWISSample |
-|getSTORETData* | getWQPSample |
-|getSampleDataFromFile | getUserSample |
-|getDailyDataFromFile | getUserDaily |
-|getMetaData | splits into getNWISInfo and getUserInfo |
-|getSiteFileData | getNWISSiteInfo |
-|getParameterInfo | getNWISPcodeInfo |
-|getDataAvailability | getNWISDataAvailability |
-|'retrieve' functions | 'get' |
+|getDVData | readNWISDaily |
+|getSampleData  |     readNWISSample |
+|getSTORETData* | readWQPSample |
+|getSampleDataFromFile | readUserSample |
+|getDailyDataFromFile | readUserDaily |
+|getMetaData | splits into readNWISInfo and readUserInfo |
 
+
+###dataRetrieval 1.4.0
+Changed naming convention from 'retrieve' to 'get'
 Changed WaterML2 rbind fill from plyr function to dplyr. Removed plyr import, added dplyr.
 
 
