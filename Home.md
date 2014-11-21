@@ -25,6 +25,12 @@ To install the `EGRET` and `dataRetrieval` packages you need to be using R 3.0 o
 	install.packages(c("dataRetrieval","EGRET"))
 ```
 
+Note to users of earlier versions of `EGRET`
+----------------------
+
+Please see the following link for information on converting deprecated workflow:
+
+[link](https://github.com/USGS-R/EGRET/wiki/Note-to-users-of-earlier-versions-of-EGRET)
 
 Background Information
 ----------------------
