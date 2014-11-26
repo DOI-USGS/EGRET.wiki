@@ -1,6 +1,6 @@
 For those of you who have been using `EGRET` and `dataRetrieval` be aware of the following major changes:
 
-1) the names of all of the functions used to retrieve data have changed.  Here is a crosswalk table of the old function names and the new ones:
+1) the names of all of the functions used to retrieve data have changed based on initial user feedback.  Here is a crosswalk table of the old function names and the new ones:
 
 |Old function name | Current function name |
 |-----------------|:-------------------|
