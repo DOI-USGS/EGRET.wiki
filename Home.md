@@ -18,13 +18,6 @@ An recent presentation on an overview of `dataRetrieval` and `EGRET` can be foun
 
 Package Installation
 ---------------------------------
-Both `EGRET` and `dataRetrieval` have been accepted to CRAN. We are waiting on the binaries to make it to all of the CRAN mirrors, so for the time being, install the packages using the `devtools` package:
-
-```R
-	library(devtools)
-        install_github("USGS-R/dataRetrieval")
-        install_github("USGS-R/EGRET")
-```
 
 To install the `EGRET` and `dataRetrieval` packages from CRAN use the following command:
 ```R
