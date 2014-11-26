@@ -19,4 +19,4 @@ and if you also have the object called surfaces then you should give the command
 ```R
 eList <- as.egret(INFO,Daily,Sample,surfaces)
 ```
-You will note that virtually every function that you use to produce tables or graphics now has eList as its first argument.  So, for example, rather than ```R plotConcHist() ```R you would now say `plotConcHist(eList)`.  If you are in doubt about how to work with the functions you can always refer to their help page (for example ?plotConcHist). 
+You will note that virtually every function that you use to produce tables or graphics now has eList as its first argument.  So, for example, rather than `plotConcHist()`R you would now say `plotConcHist(eList)`.  If you are in doubt about how to work with the functions you can always refer to their help page (for example ?plotConcHist). 
