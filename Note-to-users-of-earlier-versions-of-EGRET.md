@@ -21,7 +21,7 @@ eList <- as.egret(INFO,Daily,Sample,surfaces)
 ```
 You will note that virtually every function that you use to produce tables or graphics now has `eList` as its first argument.  So, for example, rather than `plotConcHist()`R you would now say `plotConcHist(eList)`.  If you are in doubt about how to work with the functions you can always refer to their help page (for example `?plotConcHist`). 
 
-3. Change in `mergeReport` behavior. 
+3) Change in `mergeReport` behavior. 
 
 Previously `mergeReport` would return a `Sample` data frame that was updated with discharge information. Now, the function returns the `EGRET` object (commonly referred to in the workflow examples as `eList`). In the returned `eList`, the `Sample` data frame includes the updated discharge information. So, if you want to either look at that data frame, you can extract it as follows:
 
