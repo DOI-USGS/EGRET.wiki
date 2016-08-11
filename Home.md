@@ -214,6 +214,48 @@ Additionally, to subscribe to an email list concerning updates to these R packag
 
 Version updates
 ---------------
+
+EGRET 2.6.0
+===========
+* start/end year argument names unified to yearStart and yearEnd (previously included startYear and endYear)
+
+EGRET 2.5.3
+===========
+* Argument for randomized censored values names randomCensored
+
+EGRET 2.5.0
+===========
+* Added an argument to the concentration and residual plotting functions to randomize the censored values for the plots.
+* Minor bug fixes
+
+EGRET 2.3.1
+===========
+* Removed unnecessary disclaimer.
+
+EGRET 2.2.0
+===========
+* Minor bug fixes
+* Added kg/year option for flux
+
+
+EGRET 2.1.4
+===========
+* Updated CITATION file
+
+
+EGRET 2.1.1
+===========
+* Exposed sysdata.rda constants
+* Fixed some inconsistancies in readUserInfo function
+* Added prettyDate argument to plotFluxTimeDaily, plotConcTimeDaily, and plotQTimeDaily. This overrides the 'pretty' axis so that the plot starts and ends exactly at the startYear/endYear arguments
+* Added testthat unit tests
+* Added kg/year flux constant
+
+EGRET 2.1.0
+===========
+* Updated processQWData to be more inclusive of Water Quality Portal data
+* Moved some lookup files (month labels, flux labels) to sysdata.rda
+
 ###EGRET 2.0.0
 * November 13, 2014
 * New workflow 
